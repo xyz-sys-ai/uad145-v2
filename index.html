@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UAD</title>
-  <meta name="description" content="U.A. Duymaz — Systems, strategy, and execution." />
+  <title>UAD — System Architect</title>
+  <meta name="description" content="UAD designs systems for decision, structure, and execution under real conditions." />
+  <meta property="og:title" content="UAD — System Architect" />
+  <meta property="og:description" content="UAD designs systems for decision, structure, and execution under real conditions." />
+  <meta property="og:type" content="website" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <nav class="topnav">
+  <nav class="topnav" role="navigation" aria-label="Main navigation">
     <div class="topnav-inner">
       <a href="#home" class="nav-logo">UAD</a>
 
-      <!-- Left: in-page scroll sections -->
       <div class="nav-boxes nav-sections">
-        <a href="#about"    class="nav-box" data-section="about"    data-i18n="nav.about">About</a>
-        <a href="#thinking" class="nav-box" data-section="thinking" data-i18n="nav.thinking">Thinking</a>
-        <a href="#work"     class="nav-box" data-section="work"     data-i18n="nav.work">Work</a>
-        <a href="#contact"  class="nav-box" data-section="contact"  data-i18n="nav.contact">Contact</a>
-        <a href="#note"     class="nav-box" data-section="note"     data-i18n="nav.note">Note</a>
+        <a href="#system"     class="nav-box" data-section="system"     data-i18n="nav.system">System</a>
+        <a href="#principles" class="nav-box" data-section="principles" data-i18n="nav.principles">Principles</a>
+        <a href="#work"       class="nav-box" data-section="work"       data-i18n="nav.work">Work</a>
+        <a href="#contact"    class="nav-box" data-section="contact"    data-i18n="nav.contact">Contact</a>
       </div>
 
-      <!-- Right: system controls -->
       <div class="nav-boxes nav-pages">
         <a href="login.html" class="nav-box nav-page" data-i18n="nav.clan">Clan</a>
-        <select class="nav-box nav-page lang-select" onchange="setLanguage(this.value)">
+        <select class="nav-box nav-page lang-select" onchange="setLanguage(this.value)" aria-label="Language">
           <option value="en">EN</option>
           <option value="tr">TR</option>
           <option value="de">DE</option>
@@ -34,87 +34,118 @@
     </div>
   </nav>
 
-  <section id="home">
-    <div class="container">
-      <h1 data-i18n="hero.h1">Systems.<br>Strategy.<br>Execution.</h1>
-      <p class="tagline" data-i18n="hero.tagline">I work where structure determines outcome.</p>
-    </div>
-  </section>
+  <main>
 
-  <section id="about">
-    <div class="container">
-      <h2 data-i18n="about.h2">About</h2>
-      <p data-i18n="about.p1">I design and refine systems that hold under pressure.</p>
-      <p data-i18n="about.p2">My work sits at the intersection of business architecture, operational design, and long-term execution.</p>
-      <p class="muted" data-i18n="about.p3">The focus is clarity, structure, and alignment over time.</p>
-    </div>
-  </section>
+    <section id="home" aria-label="Identity">
+      <div class="container hero-container">
+        <h1 class="hero-name">UAD</h1>
+        <p class="hero-role" data-i18n="hero.role">System Architect</p>
+        <p class="hero-desc" data-i18n="hero.desc">I design systems for decision, structure, and execution.<br>Built to operate under real conditions.</p>
+        <p class="location" data-i18n="hero.location">Dubai · Istanbul</p>
+      </div>
+    </section>
 
-  <section id="thinking">
-    <div class="container">
-      <h2 data-i18n="thinking.h2">Thinking</h2>
-      <p class="section-label" data-i18n="thinking.label1">Every system is evaluated through:</p>
-      <ul class="term-list">
-        <li><span class="term">TÖZ</span> <span data-i18n="thinking.toz">alignment</span></li>
-        <li><span class="term">SEYR</span> <span data-i18n="thinking.seyr">flow</span></li>
-        <li><span class="term">KIRILMA</span> <span data-i18n="thinking.kirilma">pressure</span></li>
-        <li><span class="term">KAVŞAK</span> <span data-i18n="thinking.kavsak">decision</span></li>
-      </ul>
-      <p class="section-label" data-i18n="thinking.label2">In practice:</p>
-      <ul class="plain-list">
-        <li data-i18n="thinking.li1">simplifying decision structures</li>
-        <li data-i18n="thinking.li2">identifying pressure points early</li>
-        <li data-i18n="thinking.li3">aligning execution with reality</li>
-      </ul>
-      <p class="closing" data-i18n="thinking.closing">The goal is not to force outcomes, but to shape the conditions where they emerge.</p>
-    </div>
-  </section>
-
-  <section id="work">
-    <div class="container">
-      <h2 data-i18n="work.h2">Work</h2>
-      <p class="section-label" data-i18n="work.label">Selected Work</p>
-      <ul class="plain-list">
-        <li data-i18n="work.li1">Designing operational systems across markets</li>
-        <li data-i18n="work.li2">Building UAD_OS as a long-term system architecture</li>
-        <li data-i18n="work.li3">Developing XYZ-SYS for scalable operations</li>
-        <li data-i18n="work.li4">Working on XYZKAL for data-driven CPQ systems</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <h2 data-i18n="contact.h2">Contact</h2>
-      <p data-i18n="contact.intro">Always Welcome</p>
-      <p class="muted" data-i18n="contact.sub">Leave a note through the form.</p>
-      <p class="location" data-i18n="contact.location">Dubai · Istanbul</p>
-    </div>
-  </section>
-
-  <section id="note">
-    <div class="container">
-      <h2 data-i18n="note.h2">Note</h2>
-      <form class="note-form" action="https://formspree.io/f/xbdqvljq" method="POST">
-        <input type="hidden" name="_subject" value="New strategic note — uad145" />
-        <input type="hidden" name="_next" value="https://uad145.com/?submitted=true#note" />
-        <div class="field">
-          <label for="name" data-i18n="note.name">Name</label>
-          <input type="text" id="name" name="name" data-i18n="note.name.placeholder" placeholder="Your name" autocomplete="off" />
+    <section id="system" aria-labelledby="system-heading">
+      <div class="container">
+        <h2 id="system-heading" data-i18n="system.h2">System</h2>
+        <p class="system-name">UAD_OS</p>
+        <p data-i18n="system.desc">A working model for building, structuring, and executing under uncertainty.</p>
+        <div class="term-list">
+          <div class="term-item">
+            <span class="term">TÖZ</span>
+            <span data-i18n="system.toz">core alignment</span>
+          </div>
+          <div class="term-item">
+            <span class="term">SEYR</span>
+            <span data-i18n="system.seyr">natural flow</span>
+          </div>
+          <div class="term-item">
+            <span class="term">DSY</span>
+            <span data-i18n="system.dsy">process governance model</span>
+          </div>
         </div>
-        <div class="field">
-          <label for="email" data-i18n="note.email">Email</label>
-          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="off" required />
+        <p class="closing" data-i18n="system.closing">The system is not theoretical. It is built through real decisions, real constraints, and real outcomes.</p>
+      </div>
+    </section>
+
+    <section id="principles" aria-labelledby="principles-heading">
+      <div class="container">
+        <h2 id="principles-heading" data-i18n="principles.h2">Principles</h2>
+        <div class="principles-list">
+          <p data-i18n="principles.p1">No noise.</p>
+          <p data-i18n="principles.p2">No forced timing.</p>
+          <p data-i18n="principles.p3">No artificial growth.</p>
+          <p class="principle-gap" data-i18n="principles.p4">Structure before motion.</p>
+          <p data-i18n="principles.p5">Clarity before scale.</p>
+          <p class="principle-gap" data-i18n="principles.p6">If the system holds, execution follows.</p>
+          <p data-i18n="principles.p7">If not, nothing matters.</p>
         </div>
-        <div class="field">
-          <label for="message" data-i18n="note.message">Message</label>
-          <textarea id="message" name="message" rows="5" data-i18n="note.message.placeholder" placeholder="Write something..." required></textarea>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <h2 id="work-heading" data-i18n="work.h2">Selected Work</h2>
+        <div class="work-list">
+          <div class="work-item">
+            <p class="work-title">Orgadata / Forterro Transaction</p>
+            <p class="work-desc" data-i18n="work.orgadata">Structured exit and strategic negotiation layer.</p>
+          </div>
+          <div class="work-item">
+            <p class="work-title">UAD_OS</p>
+            <p class="work-desc" data-i18n="work.uados">Personal operating system for strategic execution.</p>
+          </div>
+          <div class="work-item">
+            <p class="work-title">DSY</p>
+            <p class="work-desc" data-i18n="work.dsy">A management doctrine for natural process leadership.</p>
+          </div>
+          <div class="work-item">
+            <p class="work-title">XYZKAL</p>
+            <p class="work-desc" data-i18n="work.xyzkal">Data-driven CPQ and operational intelligence system.</p>
+          </div>
+          <div class="work-item">
+            <p class="work-title">XYZ-SYS</p>
+            <p class="work-desc" data-i18n="work.xyzsys">Systems layer for structured execution and decision support.</p>
+          </div>
         </div>
-        <button type="submit" data-i18n="note.submit">Send</button>
-      </form>
-      <p class="form-success" id="note-success" data-i18n="note.success">Message received.</p>
+        <p class="closing" data-i18n="work.closing">Focused on systems where structure determines outcome.</p>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" data-i18n="contact.h2">Always Welcome</h2>
+        <p data-i18n="contact.intro">For aligned conversations, leave a note.</p>
+        <p class="location" data-i18n="contact.location">Dubai · Istanbul</p>
+
+        <form class="note-form" action="https://formspree.io/f/xbdqvljq" method="POST">
+          <input type="hidden" name="_subject" value="New strategic note — uad145" />
+          <input type="hidden" name="_next" value="https://uad145.com/?submitted=true#contact" />
+          <div class="field">
+            <label for="name" data-i18n="note.name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" data-i18n="note.name.placeholder" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="email" data-i18n="note.email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="off" required />
+          </div>
+          <div class="field">
+            <label for="message" data-i18n="note.message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write something..." data-i18n="note.message.placeholder" required></textarea>
+          </div>
+          <button type="submit" data-i18n="note.submit">Send</button>
+        </form>
+        <p class="form-success" id="note-success" data-i18n="note.success">Message received.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-mark">UAD</span>
     </div>
-  </section>
+  </footer>
 
   <script src="lang.js"></script>
   <script>
